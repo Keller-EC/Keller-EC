@@ -14,6 +14,9 @@ I build my own tooling in Go and Python. I run exekit.org — an archive of PoC 
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-1E8FA6?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-D9733E?style=flat-square&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-B23A2E?style=flat-square&logo=go&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1E8FA6?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-D9733E?style=flat-square&logo=git&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-B23A2E?style=flat-square&logo=postgresql&logoColor=white)
 
 ![Exploit Development](https://img.shields.io/badge/Exploit%20Development-B23A2E?style=flat-square)
 ![System Administration](https://img.shields.io/badge/System%20Administration-1E8FA6?style=flat-square)
