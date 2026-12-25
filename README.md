@@ -8,12 +8,15 @@ I build my own tooling in Go and Python. I run exekit.org — an archive of PoC 
 
 <img src="assets/divider.jpg" width="100%" alt="divider" />
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-2B579A?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1E8FA6?style=flat-square&logo=linux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-D9733E?style=flat-square&logo=windows&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-B23A2E?style=flat-square&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-1E8FA6?style=flat-square)
+![Python](https://img.shields.io/badge/Python-D9733E?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-B23A2E?style=flat-square&logo=go&logoColor=white)
 
-![Exploit Development](https://img.shields.io/badge/Exploit%20Development-30363D?style=flat-square)
-![System Administration](https://img.shields.io/badge/System%20Administration-30363D?style=flat-square)
+![Exploit Development](https://img.shields.io/badge/Exploit%20Development-B23A2E?style=flat-square)
+![System Administration](https://img.shields.io/badge/System%20Administration-1E8FA6?style=flat-square)
+![Red Team](https://img.shields.io/badge/Red%20Team-B23A2E?style=flat-square)
+![Web Pentest](https://img.shields.io/badge/Web%20Pentest-D9733E?style=flat-square)
+![Active Directory Pentest](https://img.shields.io/badge/Active%20Directory%20Pentest-1E8FA6?style=flat-square)
