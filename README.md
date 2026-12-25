@@ -6,19 +6,13 @@ I build my own tooling in Go and Python. I run exekit.org — an archive of PoC 
 
 ---
 
-### Tech stack
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-2B579A?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
-**Systems &amp; infrastructure**  
-![Linux](https://img.shields.io/badge/Linux-30363D?style=flat-square&logo=linux&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-30363D?style=flat-square&logo=windows&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-30363D?style=flat-square&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-30363D?style=flat-square)
-
-**Languages**  
-![Python](https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-30363D?style=flat-square&logo=go&logoColor=white)
-
-**Focus**  
 ![Exploit Development](https://img.shields.io/badge/Exploit%20Development-30363D?style=flat-square)
 ![System Administration](https://img.shields.io/badge/System%20Administration-30363D?style=flat-square)
 
