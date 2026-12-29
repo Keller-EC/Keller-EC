@@ -24,7 +24,6 @@ I build my own tooling in Go and Python. I run exekit.org — an archive of PoC 
 ![Web Pentest](https://img.shields.io/badge/Web%20Pentest-D9733E?style=flat-square)
 ![Active Directory Pentest](https://img.shields.io/badge/Active%20Directory%20Pentest-1E8FA6?style=flat-square)
 
-<img src="assets/divider.jpg" width="100%" alt="divider" />
 
 <details>
 <summary><b>PGP public key</b> &nbsp;·&nbsp; <code>294E 6924 CB3B 770D</code></summary>
