@@ -27,14 +27,13 @@ I build my own tooling in Go and Python. I run exekit.org — an archive of PoC 
 <img src="assets/divider.jpg" width="100%" alt="divider" />
 
 <details>
-<summary><code>-----BEGIN PGP PUBLIC KEY BLOCK-----</code></summary>
+<summary><b>PGP public key</b> &nbsp;·&nbsp; <code>294E 6924 CB3B 770D</code></summary>
 
 ```text
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Comment: User ID:	Keller-EC <359679228+Keller-EC@users.noreply.github.com>
 Comment: Valid from:	12/29/2026 8:12 AM
 Comment: Valid until:	12/29/2029 12:00 PM
-Comment: Type:	4,096-bit RSA (secret key available)
 Comment: Usage:	Signing, Encryption, Certifying User IDs
 Comment: Fingerprint:	1950 7697 CBCB 08E8 F2AF  2C3B 294E 6924 CB3B 770D
 
